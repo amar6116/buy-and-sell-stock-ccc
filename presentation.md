@@ -32,19 +32,3 @@ It allows users to clearly see the peaks and valleys of the stock market, valida
 
 ---
 
-## 🎓 Common Viva Questions
-1. **Why does Greedy fail for K transactions?**
-   *Greedy just takes local profits. It might take two small profits, wasting the limited 'K' trades, missing out on a massive profit later on.*
-2. **What is the Time Complexity?**
-   *Greedy algorithms run in `O(N)` time. DP runs in `O(N)` for Cooldown/Fee, and `O(N * K)` for K-transactions.*
-3. **What real-world value does this have?**
-   *It models algorithmic trading concepts used by quantitative analysts to backtest strategies against historical data.*
-
----
-
-## ⭐ End-Semester Rating: 9/10
-✅ Combines Arrays & Optimization Logic
-✅ Practical Real-World Application
-✅ Clearly contrasts Greedy vs DP
-
-*Ready to run!*
